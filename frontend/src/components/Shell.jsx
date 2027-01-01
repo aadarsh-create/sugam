@@ -1,6 +1,7 @@
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useRef, useState, useSyncExternalStore } from "react";
 import { Link, NavLink, useMatch } from "react-router-dom";
 import { usePrefs } from "../prefs.jsx";
+import { readBackendStatus, subscribeBackendStatus } from "../api.js";
 
 const STYLES = [
   ["short", "Short chunks", "Brief sentences, one idea at a time"],
@@ -101,6 +102,7 @@ function PrefsPanel() {
 export default function Shell({ children }) {
   const { open, setOpen } = usePrefs();
   const m = useMatch("/chapter/:id/*");
+  const backendStatus = useSyncExternalStore(subscribeBackendStatus, readBackendStatus);
   const [offline, setOffline] = useState(!navigator.onLine);
   useEffect(() => {
     const on = () => setOffline(false), off = () => setOffline(true);
@@ -121,6 +123,17 @@ export default function Shell({ children }) {
           </nav>
         )}
         <button className="btn ghost" onClick={() => setOpen(true)} aria-haspopup="dialog">How I learn best</button>
+        <span
+          className={`backend-status ${backendStatus}`}
+          role="status"
+          aria-live="polite"
+          tabIndex={0}
+          title="The server can take 20-40 seconds to respond the first time because of free-tier cold starts."
+          data-tooltip="The server can take 20-40 seconds to respond the first time because of free-tier cold starts."
+        >
+          <span className="backend-status-dot" aria-hidden="true" />
+          Backend {backendStatus === "waking" ? "Waking server" : backendStatus}
+        </span>
       </header>
       {offline && <p className="offline" role="status">You are offline. Parts you have already opened still work.</p>}
       <main id="main">{children}</main>
