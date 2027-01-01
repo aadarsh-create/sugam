@@ -1,0 +1,7 @@
+Photosynthesis is the process by which green plants, algae and some bacteria convert light energy into chemical energy. Chlorophyll, a pigment found in chloroplasts, absorbs sunlight.
+
+During the light-dependent reactions, absorbed energy splits water molecules. Oxygen is released as a by-product, and the energy carriers ATP and NADPH are produced.
+
+In the Calvin cycle, the energy stored in ATP and NADPH is used to fix carbon dioxide from the air into glucose, a sugar that is the plant's primary source of chemical energy.
+
+The glucose is either used in cellular respiration to fuel growth and repair, or converted into starch for storage and cellulose for structural support.
