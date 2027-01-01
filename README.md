@@ -8,7 +8,7 @@ Built for **GHCI 27, PS2: Accessible Learning**.
 
 [![Watch the demo](media/thumbnail.png)](https://cdn.jsdelivr.net/gh/aadarsh-create/sugam@main/media/demo.mp4)
 
-[🌐 Live demo](https://YOUR-DEMO-URL) · [📑 Presentation](media/presentation.pptx)
+[🌐 Live demo](https://ui-sugam.onrender.com) · [📑 Presentation](https://view.officeapps.live.com/op/view.aspx?src=https://raw.githubusercontent.com/aadarsh-create/sugam/main/media/presentation.pptx)
 
 ## 💡 The problem
 
