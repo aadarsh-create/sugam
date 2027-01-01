@@ -6,7 +6,7 @@ Sugam rebuilds any textbook chapter around the learner: shorter sentences, plain
 Telugu, quick checks, and answers that come only from the page.
 Built for **GHCI 27, PS2: Accessible Learning**.
 
-[🌐 Live demo](#) · [🎥 Demo video](#) · [📑 Pitch deck](#)
+[![Watch the demo](media/thumbnail.png)](https://cdn.jsdelivr.net/gh/aadarsh-create/sugam@main/media/demo.mp4)
 
 ## 💡 The problem
 
